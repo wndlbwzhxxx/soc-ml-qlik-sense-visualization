@@ -1,0 +1,8 @@
+{
+  "name": "SOC / Почему так?",
+  "description": "Практика 3.7, SHAP и сверка решений модели, команда №33",
+  "type": "visualization",
+  "version": "1.0.0",
+  "icon": "barchart",
+  "author": "SOC, команда №33"
+}
