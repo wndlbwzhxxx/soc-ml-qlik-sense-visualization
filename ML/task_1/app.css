@@ -1,0 +1,29 @@
+*{box-sizing:border-box} html,body,#root{margin:0!important;background:#edf0f2!important;font-family:Arial,sans-serif!important;font-size:12px!important} .soc1{padding:7px!important;display:flex!important;flex-direction:column!important;gap:6px!important;min-width:0!important} .soc1 .taipy-part,.soc1 .taipy-layout{margin:0!important;min-width:0!important;min-height:0!important} .soc1 p{margin:0!important} .heading{display:flex!important;justify-content:space-between!important;align-items:center!important;background:white;padding:5px 10px!important;border:1px solid #d5dce1} .heading-title{font-size:19px!important;font-weight:600!important;color:#344D63} .selection{font-size:11px!important;color:#526778} .filters,.nav,.kpis,.three{gap:6px!important;align-items:stretch!important} .filter,.panel,.kpi{background:white!important;border:1px solid #d5dce1!important;border-radius:0!important;box-shadow:none!important} .filter{padding:3px 6px!important;font-size:11px!important} .soc1 .MuiInputBase-root{font-size:12px!important;min-height:28px!important;border-radius:0!important} .soc1 .MuiInputBase-input{padding:5px 8px!important} .soc1 .MuiButton-root{background:#344D63!important;color:white!important;border:0!important;border-radius:2px!important;text-transform:none!important;font-size:11px!important;padding:4px 8px!important;min-height:25px!important} .kpi{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:60px!important;background:#e1ebf3!important;text-align:center;padding:3px!important} .kpi.alert{background:#fbe2e2!important} .kpi-label{font-size:11px!important;color:#344D63!important} .kpi .MuiButton-root{background:transparent!important;color:#344D63!important;font-size:25px!important;line-height:1!important;width:100%!important;padding:2px!important} .kpi.alert .MuiButton-root{color:#C9363E!important} .queue,.load{display:flex;flex-direction:column;gap:6px} .panel{padding:0!important;overflow:hidden!important} .panel .MuiPaper-root,.panel .taipy-chart{box-shadow:none!important;border-radius:0!important;margin:0!important;padding:0!important} .modebar{display:none!important} .registry-title{font-size:13px!important;font-weight:600!important;padding:4px 8px!important} .registry .MuiTableCell-root{font-size:11px!important;padding:3px 6px!important} .soc1 .MuiToggleButton-root{font-size:11px!important;padding:4px 8px!important;text-transform:none!important} .soc1 .Mui-selected{background:#d9e5ed!important;color:#344D63!important}
+
+/* Compact viewport layout */
+.soc1{height:calc(100dvh - 8px)!important;gap:5px!important;padding:5px!important;overflow:auto!important}
+.soc1 .heading{flex:0 0 34px!important;padding:2px 8px!important}.heading-title{font-size:17px!important}
+.soc1 .filters,.soc1 .nav,.soc1 .kpis,.soc1 .three{display:grid!important;grid-auto-flow:row!important;gap:5px!important;align-items:stretch!important}
+.soc1 .filters{grid-template-columns:1fr 1fr 1.2fr 1.5fr 1.5fr .55fr!important;flex:0 0 60px!important}
+.soc1 .nav{grid-template-columns:1fr 1.6fr .45fr!important;flex:0 0 42px!important;align-items:center!important}
+.soc1 .kpis{grid-template-columns:repeat(8,minmax(0,1fr))!important;flex:0 0 68px!important}
+.soc1 .three{grid-template-columns:repeat(3,minmax(0,1fr))!important}.soc1 .load .three{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.soc1 .filters > *, .soc1 .nav > *, .soc1 .kpis > *, .soc1 .three > *{min-width:0!important;margin:0!important;padding:0!important}
+.soc1 .filter{padding:3px 6px!important}.soc1 .MuiInputBase-root{height:32px!important;min-height:32px!important;font-size:12px!important}.soc1 .MuiInputBase-input,.soc1 .MuiSelect-select{padding:5px 8px!important}.soc1 .MuiFormControl-root{margin:0!important;width:100%!important}.soc1 .MuiInputLabel-root{font-size:11px!important}
+.soc1 .kpi{height:68px!important;min-height:0!important;gap:0!important}.soc1 .kpi-label{font-size:11px!important}.soc1 .kpi .MuiButton-root{min-height:28px!important;height:32px!important;font-size:25px!important}.soc1 .kpi .MuiAvatar-root{display:none!important}
+.soc1 .queue,.soc1 .load{gap:5px!important}.soc1 .registry .MuiTablePagination-root{min-height:28px!important}.soc1 .registry .MuiTablePagination-toolbar{min-height:28px!important}.soc1 .registry .MuiTableCell-root{padding:2px 5px!important}.red-cell{color:#C9363E!important;background:#fbe2e2!important;font-weight:600!important}
+
+/* Natural page flow: never shrink chart panels to fit the viewport. */
+html,body,#root{height:auto!important;min-height:100%!important;overflow-y:visible!important}
+.soc1{height:auto!important;min-height:100vh!important;overflow:visible!important;gap:6px!important}
+.soc1 > *, .soc1 .queue > *, .soc1 .load > *{flex-shrink:0!important}
+.soc1 .heading,.soc1 .filters,.soc1 .kpis,.soc1 .nav{flex:0 0 auto!important}
+.soc1 .nav{display:grid!important;grid-template-columns:minmax(230px,1fr) minmax(200px,1.5fr) minmax(100px,.6fr)!important;min-height:48px!important;padding:5px 0!important;align-items:center!important}
+.soc1 .nav-cell{display:flex!important;align-items:center!important;min-width:0!important;position:relative!important}
+.soc1 .nav-cell .MuiFormControl-root{width:100%!important}
+.soc1 .nav-cell .MuiButton-root{width:100%!important}
+.soc1 .queue,.soc1 .load{height:auto!important;min-height:0!important;overflow:visible!important}
+.soc1 .panel{overflow:visible!important;min-height:0!important;height:auto!important}
+.soc1 .three{align-items:stretch!important;grid-auto-rows:auto!important}
+.soc1 .kpi .MuiButton-root:hover{background:transparent!important}
+.soc1 .registry{min-height:270px!important}

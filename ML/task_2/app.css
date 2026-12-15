@@ -1,0 +1,92 @@
+* {box-sizing:border-box;}
+html,body,#root {margin:0!important; width:100%; height:100%; background:#efefef!important; font-family:Arial,sans-serif!important;}
+/* Unscoped selectors also work when Taipy attaches custom classes to inner elements. */
+.dashboard {height:calc(100vh - 12px)!important; display:grid!important; grid-template-rows:minmax(0,26fr) minmax(0,36fr) minmax(0,38fr)!important; gap:7px!important; padding:0!important; min-height:0!important;}
+.top-row,.middle-row,.bottom-row,.filters,.kpi-grid,.matrix {min-height:0!important; height:100%!important; gap:7px!important; align-items:stretch!important;}
+.section {display:grid!important; grid-template-rows:clamp(23px,4vh,36px) minmax(0,1fr)!important; gap:7px!important; height:100%!important; min-height:0!important;}
+.question,.threshold-panel,.date-panel,.kpi,.matrix-cell,.plot-panel {background:#fff!important; border:1px solid #dedede!important; border-radius:0!important; box-shadow:none!important; min-height:0!important;}
+.question {display:flex!important; align-items:center!important; padding:5px 9px!important; font-size:clamp(9px,.68vw,12px)!important; overflow:hidden;}
+.controls {display:grid!important; grid-template-rows:16% 16% minmax(0,1fr)!important; gap:7px!important; min-height:0!important;}
+.period-button,.period-button button,button.period-button {background:#00647b!important;color:white!important;border:0!important;border-radius:3px!important;width:100%!important;height:100%!important;min-height:0!important;padding:0!important;font-size:12px!important;text-transform:none!important;}
+.threshold-panel,.date-panel {padding:10px!important;font-size:12px!important;overflow:hidden;}
+.threshold-label {font-size:13px!important;font-weight:600!important;}
+.threshold-panel .MuiSlider-root {color:#bdbdbd!important;margin-top:12px!important;}
+.threshold-panel .MuiSlider-thumb {background:#eee!important;border:1px solid #ddd!important;}
+.kpi-grid {grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,.43fr)!important;}
+.matrix {grid-template-rows:repeat(2,minmax(0,1fr))!important;}
+.kpi,.matrix-cell {display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;text-align:center!important;padding:2px!important;line-height:1.12!important;overflow:hidden;}
+.tile-label {display:block!important;color:#666!important;font-size:clamp(13px,1.35vw,23px)!important;}
+.kpi-value {font-size:clamp(21px,2.1vw,36px)!important;color:#161616!important;}
+.miss-rate {color:#86205e!important;font-size:14px!important;}
+.small-kpi .tile-label {font-size:11px!important;}
+.small-value {font-size:15px!important;}
+.matrix-cell .tile-label {font-size:clamp(18px,1.9vw,31px)!important;margin-bottom:5px!important;}
+.matrix-value {font-size:clamp(25px,2.3vw,39px)!important;color:#00647b!important;}
+.matrix-rate {font-size:clamp(11px,1vw,17px)!important;color:#00647b!important;vertical-align:super!important;}
+.plot-panel {height:100%!important;overflow:hidden!important;padding:0!important;}
+.plot-panel .MuiPaper-root,.plot-panel .taipy-chart {box-shadow:none!important;border-radius:0!important;margin:0!important;padding:0!important;}
+.dashboard p,.question p,.kpi p,.matrix-cell p {margin:0!important;}
+/* Explicit viewport sizing and reset of Taipy's default layout padding. */
+html, body {overflow:hidden!important; font-size:14px!important;}
+.dashboard {height:calc(100dvh - 12px)!important; width:100%!important; padding:0!important; margin:0!important; grid-template-rows:minmax(0,26fr) minmax(0,36fr) minmax(0,38fr)!important;}
+.dashboard .taipy-part,.dashboard .taipy-layout {margin:0!important; padding:0!important; min-width:0!important; min-height:0!important;}
+.dashboard .question {padding:4px 8px!important; font-size:11px!important;}
+.dashboard .threshold-panel,.dashboard .date-panel {padding:10px!important;}
+.dashboard .MuiButton-root {background:#00647b!important;color:#fff!important;border:0!important;border-radius:3px!important;min-height:0!important;padding:4px!important;font-size:12px!important;text-transform:none!important;width:100%!important;}
+.dashboard .controls > * {min-height:0!important;}
+.dashboard .value-line {display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:center!important;gap:3px!important;}
+.dashboard .MuiSlider-root {color:#ccc!important;}
+.dashboard .MuiPaper-root {box-shadow:none!important;border-radius:0!important;}
+.dashboard .plot-panel .taipy-chart {height:100%!important;min-height:0!important;}
+.dashboard .plot-panel .js-plotly-plot {width:100%!important;}
+.dashboard .modebar {display:none!important;}
+.dashboard .tile-label {line-height:1.15!important;}
+.dashboard .matrix-cell .tile-label {font-size:clamp(16px,1.8vw,30px)!important;}
+.dashboard .kpi-value {font-size:clamp(20px,2.1vw,36px)!important;}
+.dashboard .matrix-value {font-size:clamp(24px,2.3vw,39px)!important;}
+.dashboard .small-kpi .tile-label {font-size:11px!important;}
+/* Final compact sizing: reset inherited MUI typography and button grid sizing. */
+.dashboard {padding:6px!important; height:100dvh!important; gap:7px!important; grid-template-rows:minmax(0,26fr) minmax(0,36fr) minmax(0,38fr)!important;}
+.dashboard .controls {grid-template-rows:minmax(0,17fr) minmax(0,17fr) minmax(0,66fr)!important; height:100%!important; gap:6px!important; overflow:hidden!important;}
+.dashboard .button-row {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:minmax(0,1fr)!important; height:100%!important; min-height:0!important; gap:6px!important;}
+.dashboard .button-row > *, .dashboard .controls > * {min-height:0!important; min-width:0!important; max-height:100%!important; margin:0!important;}
+.dashboard .period-button {height:auto!important; min-height:0!important; max-height:100%!important; align-self:stretch!important; overflow:hidden!important;}
+.dashboard button.period-button,.dashboard .period-button button,.dashboard .button-row .MuiButton-root,.dashboard .reset-button.MuiButton-root {height:100%!important;min-height:0!important;max-height:100%!important; padding:0 4px!important; font-size:clamp(9px,1.35vh,13px)!important;line-height:1!important; font-weight:600!important;}
+.dashboard .threshold-panel,.dashboard .date-panel {padding:8px!important;}
+.dashboard .threshold-label,.dashboard .threshold-label * {font-size:clamp(10px,1.65vh,15px)!important;line-height:1.15!important;}
+.dashboard .threshold-panel .MuiSlider-root {width:100%!important; margin:8px 0 0!important; padding:10px 0!important; color:#ccc!important;}
+.dashboard .MuiSlider-thumb {box-shadow:none!important;width:16px!important;height:16px!important;}
+.dashboard .question,.dashboard .question * {font-size:clamp(8px,1.25vh,12px)!important;line-height:1.2!important; white-space:normal!important;}
+.dashboard .kpi-grid {grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,.48fr)!important;}
+.dashboard .kpi .tile-label,.dashboard .kpi .tile-label * {font-size:clamp(11px,2.4vh,23px)!important;line-height:1.05!important;}
+.dashboard .kpi-value,.dashboard .kpi-value * {font-size:clamp(16px,3.8vh,35px)!important;line-height:1.05!important;}
+.dashboard .small-kpi .tile-label,.dashboard .small-kpi .tile-label * {font-size:clamp(8px,1.3vh,12px)!important;line-height:1!important;}
+.dashboard .small-value,.dashboard .small-value * {font-size:clamp(10px,1.8vh,16px)!important;line-height:1!important;}
+.dashboard .matrix-cell .tile-label,.dashboard .matrix-cell .tile-label * {font-size:clamp(15px,3.5vh,31px)!important;line-height:1.1!important;}
+.dashboard .matrix-value,.dashboard .matrix-value * {font-size:clamp(20px,4.2vh,39px)!important;line-height:1!important;}
+.dashboard .rate-stack {display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:1px!important;}
+.dashboard .value-line {align-items:center!important;}
+.dashboard .rate-caption,.dashboard .rate-caption * {font-size:clamp(7px,1.15vh,10px)!important;color:#777!important;line-height:1!important;}
+.dashboard .matrix-rate,.dashboard .matrix-rate *,.dashboard .miss-rate,.dashboard .miss-rate * {font-size:clamp(10px,1.9vh,17px)!important;line-height:1!important;}
+.dashboard .date-panel .MuiInputBase-root {font-size:12px!important;min-height:28px!important;border-radius:0!important;}
+.dashboard .date-panel .MuiSelect-select {padding:6px!important;}
+
+/* Period controls: explicit wrappers avoid Taipy layout auto-placement. */
+.dashboard .controls {grid-template-rows: minmax(0,17fr) minmax(0,17fr) minmax(0,66fr)!important;}
+.dashboard .period-actions {display:flex!important; flex-direction:row!important; flex-wrap:nowrap!important; gap:6px!important; width:100%!important; height:100%!important; min-height:0!important; align-items:stretch!important; overflow:hidden!important;}
+.dashboard .period-actions .period-slot {flex:1 1 0!important; width:0!important; min-width:0!important; height:100%!important; display:flex!important; align-items:stretch!important; margin:0!important; padding:0!important;}
+.dashboard .period-reset {display:flex!important; width:100%!important; height:100%!important; min-height:0!important; overflow:hidden!important;}
+.dashboard .period-slot .MuiButton-root,.dashboard .period-reset .MuiButton-root {position:static!important; display:flex!important; align-items:center!important; justify-content:center!important; flex:1 1 auto!important; width:100%!important; height:100%!important; min-height:0!important; max-height:100%!important; margin:0!important; padding:0 4px!important; line-height:1!important; white-space:nowrap!important;}
+
+/* Stretch both Taipy wrappers and native buttons across their slots. */
+.dashboard .period-slot > *, .dashboard .period-reset > *,
+.dashboard .period-slot .taipy-button, .dashboard .period-reset .taipy-button,
+.dashboard .period-slot .period-button, .dashboard .period-reset .period-button {
+  display:flex!important; flex:1 1 100%!important; width:100%!important;
+  max-width:none!important; min-width:0!important; align-self:stretch!important;
+  margin:0!important; box-sizing:border-box!important;
+}
+.dashboard .period-slot button, .dashboard .period-reset button {
+  width:100%!important; max-width:none!important; min-width:0!important;
+  flex:1 1 100%!important; margin:0!important; align-self:stretch!important;
+}

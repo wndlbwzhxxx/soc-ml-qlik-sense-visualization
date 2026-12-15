@@ -1,0 +1,21 @@
+# Данные
+data/*.parquet
+data/*.csv
+!data/README.md
+!data/task3/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
